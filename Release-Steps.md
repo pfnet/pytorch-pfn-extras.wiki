@@ -1,5 +1,6 @@
-- Create a version bump pull-request and merge (https://github.com/pfnet/pytorch-pfn-extras/pull/24)
-- Create a release (tag) on GitHub
+- Create a version bump pull-request and merge (e.g., https://github.com/pfnet/pytorch-pfn-extras/pull/24)
+- Make sure that [all closed pull-requests](https://github.com/pfnet/pytorch-pfn-extras/pulls?q=is%3Apr+is%3Aclosed+no%3Amilestone) have a milestone.
+- Create a release note (tag) on GitHub
 - Build a sdist
 - Upload sdist to PyPI
 
