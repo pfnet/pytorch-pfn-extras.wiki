@@ -3,11 +3,12 @@
     - Set "Closed PRs" milestone to closed (unmerged) pull-requests
 - Create a release note draft on GitHub and review it
 - Publish the release note (git tag is created)
-- Build a sdist and upload it to PyPI
+- Build a sdist and upload it to the PyPI repositories
 
 ```
 python setup.py sdist
 twine upload dist/pytorch-pfn-extras-*.tar.gz
+twine upload --repository-url https://pypi.example.com/simple dist/pytorch-pfn-extras-*.tar.gz
 ```
 
 - Create a milestone for the next release
