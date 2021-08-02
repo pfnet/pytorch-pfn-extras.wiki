@@ -6,8 +6,8 @@
 - Build a sdist and upload it to the PyPI repositories
 
 ```
-# Update twine
-pip install -U twine
+# Update packaging tools (MANDATORY!)
+pip install -U pip twine setuptools
 
 # Create a sdist
 python setup.py sdist
