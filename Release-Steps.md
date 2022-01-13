@@ -15,7 +15,7 @@ python setup.py sdist
 # Upload to PyPI
 twine upload dist/pytorch-pfn-extras-*.tar.gz
 
-# Upload to internal PyPI (mirror)
+# Upload to internal PyPI (REPLACE `pypi.example.com` WITH THE INTERNAL PYPI REPOSITORY URL)
 twine upload --repository-url https://pypi.example.com/simple dist/pytorch-pfn-extras-*.tar.gz
 ```
 
